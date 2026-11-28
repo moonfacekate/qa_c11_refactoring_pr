@@ -26,7 +26,6 @@ def new_courier_data():
 @pytest.mark.usefixtures("fake_server")
 class TestCourierHelpers:
     """Тесты для процедурных хелперов."""
-
     def test_get_courier_by_id(self, client):
         """Получение курьера с id=1 (зашит в fake_api)."""
         courier = client.get_courier_by_id(1)
